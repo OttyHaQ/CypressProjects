@@ -1,0 +1,10 @@
+{
+  "name_field": "input[placeholder='Character name...']",
+  "name": "Jerry",
+  "location_field": "select[class='forms_defaultInput__3F6Ma']",
+  "location": "#root > div > div.Home_headerWrapper__1NpUD > div > div > select > option:nth-child(2)",
+  "character": ".CharacterListItem_name__2IwyZ",
+  "first_character": "button[data-test-id='character-Rick-Sanchez']",
+  "favourites": "button[data-test-id='list-Favorites']",
+  "list": "button[data-test-id='list-List']"
+}

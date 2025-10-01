@@ -1,0 +1,7 @@
+{
+  "userNameField": "#user-name",
+  "passwordField": "#password",
+  "loginBtn": "#login-button",
+  "products": "[class='title']",
+  "lockedOutErrorMsg": "[class='error-message-container error']"
+}

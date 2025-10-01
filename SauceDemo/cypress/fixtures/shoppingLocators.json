@@ -1,0 +1,29 @@
+{
+    "back_pack": "#add-to-cart-sauce-labs-backpack",
+    "bike_light": "#add-to-cart-sauce-labs-bike-light",
+    "bolt_tshirt": "#add-to-cart-sauce-labs-bolt-t-shirt",
+    "cart": ".shopping_cart_link",
+    "item_count": "#shopping_cart_container > a > span",
+    "title": ".title",
+    "checkout_Btn": "#checkout",
+    "continue_shopping_Btn": "#continue-shopping",
+    "firstName_field": "#first-name",
+    "lastName_field": "#last-name",
+    "zipCode_field": "#postal-code",
+    "cancel_Btn": "#cancel",
+    "continue_Btn": "#continue",
+    "errMsg": "[class='error-message-container error']",
+    "items_prices": "[class='inventory_item_price']",
+    "item_1_price": "#checkout_summary_container > div > div.cart_list > div:nth-child(3) > div.cart_item_label > div.item_pricebar > div",
+    "item_2_price": "#checkout_summary_container > div > div.cart_list > div:nth-child(4) > div.cart_item_label > div.item_pricebar > div",
+    "item_3_price": "#checkout_summary_container > div > div.cart_list > div:nth-child(5) > div.cart_item_label > div.item_pricebar > div",
+    "payment_info": "#checkout_summary_container > div > div.summary_info > div:nth-child(2)",
+    "shipping_info": "#checkout_summary_container > div > div.summary_info > div:nth-child(4)",
+    "item_total": ".summary_subtotal_label",
+    "tax": "#checkout_summary_container > div > div.summary_info > div.summary_tax_label",
+    "total_price": "#checkout_summary_container > div > div.summary_info > div.summary_info_label.summary_total_label",
+    "finish_Btn": "#finish",
+    "success_page": "#checkout_complete_container > img"
+
+
+}
